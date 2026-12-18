@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Trustpilot",
-  "description": "Send Trustpilot review invitations to customers after their orders. Requires a paid Trustpilot plan with the API module (Enterprise includes it). Create an API application in Trustpilot Business → Integrations → Developers → APIs to get the API key and secret.",
+  "description": "Requires a paid Trustpilot plan with the API module (Enterprise includes it). Create an API application in Trustpilot Business → Integrations → Developers → APIs to get the API key and secret.",
   "actions": [
     {
       "id": "test_connection",
@@ -41,8 +41,7 @@
           "label": "API key",
           "type": "secret",
           "required": true,
-          "admin_span": 2,
-          "description": "Trustpilot Business → Integrations → Developers → APIs"
+          "admin_span": 2
         },
         {
           "id": "api_secret",
@@ -58,20 +57,18 @@
       "id": "business_unit_id",
       "label": "Business unit ID",
       "type": "short_text",
-      "description": "Your Trustpilot business profile ID. Leave empty and run Test connection to look it up by your store's domain."
+      "description": "Leave empty and run Test connection to look it up by your store's domain."
     },
     {
       "id": "enabled",
       "label": "Enabled",
       "type": "boolean",
       "ui": "toggle",
-      "default": true,
-      "description": "Turns off all invitations without uninstalling the app"
+      "default": true
     },
     {
       "type": "field_group",
       "label": "Invitations",
-      "description": "Customers get a Trustpilot email inviting them to review your store.",
       "fields": [
         {
           "type": "field_row",
@@ -96,7 +93,7 @@
               "min": 0,
               "max": 90,
               "admin_span": 2,
-              "description": "Trustpilot sends the email this many days later. 0 sends it right away."
+              "description": "0 sends it right away"
             }
           ]
         },
@@ -108,14 +105,14 @@
               "label": "Sender name",
               "type": "short_text",
               "admin_span": 2,
-              "description": "Shown as the sender of the email. Empty: Trustpilot's default."
+              "description": "Empty: Trustpilot's default"
             },
             {
               "id": "reply_to",
               "label": "Reply-to email",
               "type": "email",
               "admin_span": 2,
-              "description": "Where customer replies go. Empty: Trustpilot's default."
+              "description": "Empty: Trustpilot's default"
             }
           ]
         },
@@ -128,7 +125,7 @@
               "type": "short_text",
               "default": "en-US",
               "admin_span": 2,
-              "description": "Locale of the email and review page, e.g. en-US, en-GB, de-DE"
+              "description": "For the email and review page, e.g. en-GB, de-DE"
             },
             {
               "id": "service_template_id",
@@ -145,7 +142,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": false,
-          "description": "Also send invitations for orders in Swell's test environment. They go to the customer's real email, so leave this off unless you're trying the app with your own address."
+          "description": "Invitations go to the customer's real email, so leave this off unless you're trying the app with your own address."
         },
         {
           "type": "field_row",
@@ -171,7 +168,7 @@
     {
       "type": "field_group",
       "label": "Product reviews",
-      "description": "Also ask customers to review the products they bought. Requires Trustpilot product reviews on your plan.",
+      "description": "Requires Trustpilot product reviews on your plan.",
       "fields": [
         {
           "id": "product_reviews",
@@ -179,7 +176,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": false,
-          "description": "Items with a SKU and a product name are added to the invitation"
+          "description": "Only items with a SKU and a product name are included"
         },
         {
           "type": "field_row",

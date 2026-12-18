@@ -63,7 +63,6 @@
           "label": "Send Trustpilot invitation",
           "function": "send-invitation",
           "loading_label": "Sending invitation…",
-          "hint": "Sends a review invitation for this order right away",
           "modal": {
             "title": "Send Trustpilot invitation",
             "description": "Trustpilot emails the customer right away, without the delay set in the app settings.",
