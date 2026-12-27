@@ -13,28 +13,28 @@
 	],
 	"images": [
 		{
+			"id": "cover",
+			"title": "Trustpilot for Swell",
+			"description": "Ask customers for a Trustpilot review after their order, at the moment you choose.",
+			"image_src": "assets/screenshots/1-cover.png"
+		},
+		{
+			"id": "how-it-works",
+			"title": "Ask for the review at the right time",
+			"description": "When an order is fulfilled, paid or placed, Trustpilot gets an invitation and emails the customer after the days you set.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
+		},
+		{
+			"id": "order-list",
+			"title": "See which orders have an invitation",
+			"description": "The order list shows each order's invitation. Select orders to invite several customers at once.",
+			"image_src": "assets/screenshots/3-order-list.png"
+		},
+		{
 			"id": "settings",
-			"title": "Connected in a few minutes",
-			"description": "Paste your Trustpilot API key and secret, then test the connection.",
-			"image_src": "assets/screenshots/1-settings.png"
-		},
-		{
-			"id": "invitations",
-			"title": "Invitations on your schedule",
-			"description": "Choose when customers are asked, and how many days Trustpilot waits.",
-			"image_src": "assets/screenshots/2-invitations.png"
-		},
-		{
-			"id": "bulk-invitations",
-			"title": "Invite past customers in bulk",
-			"description": "Select orders and send invitations in one go, with their status in the list.",
-			"image_src": "assets/screenshots/3-bulk-invitations.png"
-		},
-		{
-			"id": "order-invitation",
-			"title": "Every invitation, on its order",
-			"description": "See when the email goes out, or send it again from the order.",
-			"image_src": "assets/screenshots/4-order-invitation.png"
+			"title": "You decide when customers are asked",
+			"description": "Choose the moment, the days to wait, and the sender name and reply-to address of the email.",
+			"image_src": "assets/screenshots/4-settings.png"
 		}
 	]
 }
